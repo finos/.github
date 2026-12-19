@@ -1,6 +1,6 @@
 # FINOS Projects
 
-Here are some of FINOS' most active projects (as of 18 Dec 2026):
+Here are some of FINOS' most active projects (as of 19 Dec 2026):
 
 
 **Special Interest Groups:**
@@ -18,6 +18,7 @@ Here are some of FINOS' most active projects (as of 18 Dec 2026):
  - [Common Architecture Language Model](#Common-Architecture-Language-Model)
  - [Common Domain Model](#Common-Domain-Model)
  - [FDC3](#FDC3)
+ - [Fluxnova](#Fluxnova)
  - [Git Proxy](#Git-Proxy)
  - [JupyterLab Templates](#JupyterLab-Templates)
  - [MessageML Utilities](#MessageML-Utilities)
@@ -38,7 +39,6 @@ Here are some of FINOS' most active projects (as of 18 Dec 2026):
  - [Currency Reference Data](#Currency-Reference-Data)
  - [FDC3 Sail](#FDC3-Sail)
  - [FIN-OCR](#FIN-OCR)
- - [Fluxnova](#Fluxnova)
  - [High Throughput Compute Grid](#High-Throughput-Compute-Grid)
  - [kdb+](#kdb+)
  - [Legend](#Legend)
@@ -131,7 +131,7 @@ _Provide a continuous compliance and assurance approach to DevOps that mutually 
 
 <img src="https://raw.githubusercontent.com/finos/finos-landscape/master/hosted_logos/de-sig.svg" width="100px" />
 
-[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-3-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos-labs/distinguished-engineer-community/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-2-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos-labs/distinguished-engineer-community)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-15-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos-labs/distinguished-engineer-community/issues)
+[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-3-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos-labs/distinguished-engineer-community/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-2-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos-labs/distinguished-engineer-community)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-16-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos-labs/distinguished-engineer-community/issues)
 
 
 
@@ -317,7 +317,7 @@ _Create a space where expertise can be identified and implemented to help the fi
 
 <img src="https://raw.githubusercontent.com/finos/finos-landscape/master/hosted_logos/calm.svg" width="100px" />
 
-[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-534-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/architecture-as-code/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-188-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/architecture-as-code)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-119-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/architecture-as-code/issues)
+[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-537-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/architecture-as-code/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-188-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/architecture-as-code)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-118-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/architecture-as-code/issues)
 
 _"Architecture as Code" (AasC) aims to devise and manage software architecture via a machine readable and version-controlled codebase, fostering a robust understanding, efficient development, and seamless maintenance of complex software architectures_
 
@@ -360,7 +360,7 @@ _"Architecture as Code" (AasC) aims to devise and manage software architecture v
 
 <img src="https://raw.githubusercontent.com/finos/finos-landscape/master/hosted_logos/cdm.svg" width="100px" />
 
-[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-310-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/common-domain-model/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-149-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/common-domain-model)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-88-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/common-domain-model/issues)
+[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-311-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/common-domain-model/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-149-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/common-domain-model)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-88-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/common-domain-model/issues)
 
 _The CDM is a model for financial products, trades in those products, and the lifecycle events of those trades. It is an open source standard that aligns data, systems and processes and is available as code in multiple languages for easy implementation across technologies._
 
@@ -397,7 +397,7 @@ _The CDM is a model for financial products, trades in those products, and the li
 
 <img src="https://raw.githubusercontent.com/finos/finos-landscape/master/hosted_logos/fdc3.svg" width="100px" />
 
-[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-278-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-204-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-83-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3/issues)
+[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-279-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-205-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-83-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3/issues)
 
 _An open standard for the financial desktop._
 
@@ -438,12 +438,61 @@ _An open standard for the financial desktop._
  - [https://fdc3.finos.org](https://fdc3.finos.org)
  - [https://github.com/finos/fdc3-dotnet](https://github.com/finos/fdc3-dotnet)
  - [https://github.com/finos/cucumber-testing-steps](https://github.com/finos/cucumber-testing-steps)
+<a name="Fluxnova"></a>
+## Fluxnova - The open source BPMN platform
+
+<img src="https://raw.githubusercontent.com/finos/finos-landscape/master/hosted_logos/fluxnova.svg" width="100px" />
+
+[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-119-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/fluxnova-bpm-platform/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-45-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/fluxnova-bpm-platform)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-71-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/fluxnova-bpm-platform/issues)
+
+
+
+#### From the README:
+
+> [![FINOS - Incubating](https://cdn.jsdelivr.net/gh/finos/contrib-toolbox@master/images/badge-incubating.svg) ](https://community.finos.org/docs/governance/Software-Projects/stages/incubating)
+> [![Build CI](https://github.com/finos/fluxnova-bpm-platform/actions/workflows/build.yaml/badge.svg?branch=main&event=push) ](https://github.com/finos/fluxnova-bpm-platform/actions/workflows/build.yaml?query=branch%3Amain)
+> [![Manual latest](https://img.shields.io/badge/manual-latest-brown.svg) ](https://docs.fluxnova.finos.org/manual/latest/)
+> [![License](https://img.shields.io/github/license/finos/fluxnova-bpm-platform?color=blue&logo=apache) ](https://github.com/finos/fluxnova-bpm-platform/blob/main/LICENSE)
+> 
+> Fluxnova is a flexible framework for workflow and process automation. Its core is a native BPMN 2.0 process engine that runs inside the Java Virtual Machine. It can be embedded inside any Java application and any Runtime Container. It integrates with Java EE 6 and is a perfect match for the Spring Framework. On top of the process engine, you can choose from a stack of tools for human workflow management, operations and monitoring.
+> 
+> - Web Site: [https://fluxnova.finos.org/](https://fluxnova.finos.org/)
+> - Getting Started: [https://docs.fluxnova.finos.org/manual/latest/get-started/](https://docs.fluxnova.finos.org/manual/latest/get-started/)
+> - User Forum: [https://github.com/finos/fluxnova-bpm-platform/discussions](https://github.com/finos/fluxnova-bpm-platform/discussions)
+> - Issue Tracker: [https://github.com/finos/fluxnova-bpm-platform/issues](https://github.com/finos/fluxnova-bpm-platform/issues)
+> - Contribution Guidelines: [https://github.com/finos/fluxnova-bpm-platform/blob/main/CONTRIBUTING.md](https://github.com/finos/fluxnova-bpm-platform/blob/main/CONTRIBUTING.md)
+>... [_read more_](https://github.com/finos/fluxnova-bpm-platform)
+> 
+#### Upcoming Meetings
+
+ - **Fluxnova - AI Working Group Meeting** - _Every 2 weeks on Wednesdays_ ([Join Meeting](https://calendar.finos.org/signup?eventId=94324343329%3A2026-09-30T15%3A00%3A00Z&title=Fluxnova+-+AI+Working+Group+Meeting))
+ - **Fluxnova Public Meeting** - _Monthly on +3TU_ ([Join Meeting](https://calendar.finos.org/signup?eventId=98975602417&title=Fluxnova+Public+Meeting))
+
+[View On Calendar](https://calendar.finos.org)
+
+#### Further Details
+ - [https://github.com/finos/fluxnova-bpm-platform](https://github.com/finos/fluxnova-bpm-platform)
+ - [fluxnova.finos.org](fluxnova.finos.org)
+ - [https://github.com/finos/fluxnova-modeler](https://github.com/finos/fluxnova-modeler)
+ - [https://github.com/finos/fluxnova-feel-scala](https://github.com/finos/fluxnova-feel-scala)
+ - [https://github.com/finos/fluxnova-bpm-release-parent](https://github.com/finos/fluxnova-bpm-release-parent)
+ - [https://github.com/finos/fluxnova-release-parent](https://github.com/finos/fluxnova-release-parent)
+ - [https://github.com/finos/fluxnova-docs-manual](https://github.com/finos/fluxnova-docs-manual)
+ - [https://github.com/finos/fluxnova-examples](https://github.com/finos/fluxnova-examples)
+ - [https://github.com/finos/fluxnova-website](https://github.com/finos/fluxnova-website)
+ - [https://github.com/finos/fluxnova-docs-theme](https://github.com/finos/fluxnova-docs-theme)
+ - [https://github.com/finos/fluxnova-control-center](https://github.com/finos/fluxnova-control-center)
+ - [https://github.com/finos/fluxnova-plugins](https://github.com/finos/fluxnova-plugins)
+ - [https://github.com/finos/fluxnova-modeler-plugins](https://github.com/finos/fluxnova-modeler-plugins)
+ - [https://github.com/finos/fluxnova-testing-framework](https://github.com/finos/fluxnova-testing-framework)
+ - [https://github.com/finos/fluxnova-deploy](https://github.com/finos/fluxnova-deploy)
+ - [https://github.com/finos/fluxnova-ai](https://github.com/finos/fluxnova-ai)
 <a name="Git-Proxy"></a>
 ## Git Proxy
 
 <img src="https://raw.githubusercontent.com/finos/finos-landscape/master/hosted_logos/git-proxy.svg" width="100px" />
 
-[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-278-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/git-proxy/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-197-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/git-proxy)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-36-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/git-proxy/issues)
+[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-279-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/git-proxy/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-197-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/git-proxy)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-37-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/git-proxy/issues)
 
 _Deploy custom push protections and policies on top of Git_
 
@@ -966,7 +1015,7 @@ _FINOS Common Cloud Controls_
 
 <img src="https://raw.githubusercontent.com/finos/finos-landscape/master/hosted_logos/sail.svg" width="100px" />
 
-[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-53-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3-Sail/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-48-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3-Sail)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-52-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3-Sail/issues)
+[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-53-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3-Sail/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-49-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3-Sail)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-52-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/FDC3-Sail/issues)
 
 _Open implementation of the FDC3 standard_
 
@@ -1027,55 +1076,6 @@ _Open implementation of the FDC3 standard_
  - [https://github.com/finos/fin-ocr-train](https://github.com/finos/fin-ocr-train)
  - [https://github.com/finos/fin-ocr-sdk](https://github.com/finos/fin-ocr-sdk)
  - [https://github.com/finos/fin-ocr-cli](https://github.com/finos/fin-ocr-cli)
-<a name="Fluxnova"></a>
-## Fluxnova - The open source BPMN platform
-
-<img src="https://raw.githubusercontent.com/finos/finos-landscape/master/hosted_logos/fluxnova.svg" width="100px" />
-
-[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-119-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/fluxnova-bpm-platform/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-45-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/fluxnova-bpm-platform)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-71-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/fluxnova-bpm-platform/issues)
-
-
-
-#### From the README:
-
-> [![FINOS - Incubating](https://cdn.jsdelivr.net/gh/finos/contrib-toolbox@master/images/badge-incubating.svg) ](https://community.finos.org/docs/governance/Software-Projects/stages/incubating)
-> [![Build CI](https://github.com/finos/fluxnova-bpm-platform/actions/workflows/build.yaml/badge.svg?branch=main&event=push) ](https://github.com/finos/fluxnova-bpm-platform/actions/workflows/build.yaml?query=branch%3Amain)
-> [![Manual latest](https://img.shields.io/badge/manual-latest-brown.svg) ](https://docs.fluxnova.finos.org/manual/latest/)
-> [![License](https://img.shields.io/github/license/finos/fluxnova-bpm-platform?color=blue&logo=apache) ](https://github.com/finos/fluxnova-bpm-platform/blob/main/LICENSE)
-> 
-> Fluxnova is a flexible framework for workflow and process automation. Its core is a native BPMN 2.0 process engine that runs inside the Java Virtual Machine. It can be embedded inside any Java application and any Runtime Container. It integrates with Java EE 6 and is a perfect match for the Spring Framework. On top of the process engine, you can choose from a stack of tools for human workflow management, operations and monitoring.
-> 
-> - Web Site: [https://fluxnova.finos.org/](https://fluxnova.finos.org/)
-> - Getting Started: [https://docs.fluxnova.finos.org/manual/latest/get-started/](https://docs.fluxnova.finos.org/manual/latest/get-started/)
-> - User Forum: [https://github.com/finos/fluxnova-bpm-platform/discussions](https://github.com/finos/fluxnova-bpm-platform/discussions)
-> - Issue Tracker: [https://github.com/finos/fluxnova-bpm-platform/issues](https://github.com/finos/fluxnova-bpm-platform/issues)
-> - Contribution Guidelines: [https://github.com/finos/fluxnova-bpm-platform/blob/main/CONTRIBUTING.md](https://github.com/finos/fluxnova-bpm-platform/blob/main/CONTRIBUTING.md)
->... [_read more_](https://github.com/finos/fluxnova-bpm-platform)
-> 
-#### Upcoming Meetings
-
- - **Fluxnova - AI Working Group Meeting** - _Every 2 weeks on Wednesdays_ ([Join Meeting](https://calendar.finos.org/signup?eventId=94324343329%3A2026-09-30T15%3A00%3A00Z&title=Fluxnova+-+AI+Working+Group+Meeting))
- - **Fluxnova Public Meeting** - _Monthly on +3TU_ ([Join Meeting](https://calendar.finos.org/signup?eventId=98975602417&title=Fluxnova+Public+Meeting))
-
-[View On Calendar](https://calendar.finos.org)
-
-#### Further Details
- - [https://github.com/finos/fluxnova-bpm-platform](https://github.com/finos/fluxnova-bpm-platform)
- - [fluxnova.finos.org](fluxnova.finos.org)
- - [https://github.com/finos/fluxnova-modeler](https://github.com/finos/fluxnova-modeler)
- - [https://github.com/finos/fluxnova-feel-scala](https://github.com/finos/fluxnova-feel-scala)
- - [https://github.com/finos/fluxnova-bpm-release-parent](https://github.com/finos/fluxnova-bpm-release-parent)
- - [https://github.com/finos/fluxnova-release-parent](https://github.com/finos/fluxnova-release-parent)
- - [https://github.com/finos/fluxnova-docs-manual](https://github.com/finos/fluxnova-docs-manual)
- - [https://github.com/finos/fluxnova-examples](https://github.com/finos/fluxnova-examples)
- - [https://github.com/finos/fluxnova-website](https://github.com/finos/fluxnova-website)
- - [https://github.com/finos/fluxnova-docs-theme](https://github.com/finos/fluxnova-docs-theme)
- - [https://github.com/finos/fluxnova-control-center](https://github.com/finos/fluxnova-control-center)
- - [https://github.com/finos/fluxnova-plugins](https://github.com/finos/fluxnova-plugins)
- - [https://github.com/finos/fluxnova-modeler-plugins](https://github.com/finos/fluxnova-modeler-plugins)
- - [https://github.com/finos/fluxnova-testing-framework](https://github.com/finos/fluxnova-testing-framework)
- - [https://github.com/finos/fluxnova-deploy](https://github.com/finos/fluxnova-deploy)
- - [https://github.com/finos/fluxnova-ai](https://github.com/finos/fluxnova-ai)
 <a name="High-Throughput-Compute-Grid"></a>
 ## HTC-Grid
 
@@ -1141,7 +1141,7 @@ _kdb+ Working Group from FINOS Data Technologies program_
 
 <img src="https://raw.githubusercontent.com/finos/finos-landscape/master/hosted_logos/legend.svg" width="100px" />
 
-[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-1563-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/legend/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-270-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/legend)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-0-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/legend/issues)
+[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-1565-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/legend/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-270-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/legend)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-0-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/legend/issues)
 
 _The Legend project_
 
@@ -1466,7 +1466,7 @@ _High performance time series database_
 
 <img src="https://raw.githubusercontent.com/finos/finos-landscape/master/hosted_logos/tracdap.svg" width="100px" />
 
-[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-58-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/tracdap/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-18-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/tracdap)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-27-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/tracdap/issues)
+[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-59-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/tracdap/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-18-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/tracdap)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-27-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/tracdap/issues)
 
 _A next-generation data and analytics platform for use in highly regulated environments_
 
@@ -1491,7 +1491,7 @@ _A next-generation data and analytics platform for use in highly regulated envir
 
 <img src="https://raw.githubusercontent.com/finos/finos-landscape/master/hosted_logos/traderx.svg" width="100px" />
 
-[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-109-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/traderX/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-152-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/traderX)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-47-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/traderX/issues)
+[![GitHub Stars](https://img.shields.io/badge/⭐%20Stars-109-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/traderX/stargazers)[![GitHub Forks](https://img.shields.io/badge/⚡%20Forks-153-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/traderX)[![GitHub Issues](https://img.shields.io/badge/🔎%20Issues-47-grey?labelColor=eaebec&style=for-the-badge) ](https://github.com/finos/traderX/issues)
 
 _TraderX has evolved from a monolithic codebase into a comprehensive Knowledge Graph. Powered by Spec-Driven Development, it serves as the ultimate Pet Store for testing, learning, and integrating FINOS standards across parallel architectural states._
 
